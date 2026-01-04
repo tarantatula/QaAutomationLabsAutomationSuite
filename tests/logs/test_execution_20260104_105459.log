@@ -1,0 +1,41 @@
+2026-01-04 10:54:59 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 10:54:59 - QAAutomation - INFO - [logger.py:76] - TEST EXECUTION STARTED
+2026-01-04 10:54:59 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 10:54:59 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:54:59 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_successful_order
+2026-01-04 10:54:59 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:54:59 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:55:00 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:55:00 - QAAutomation - INFO - [logger.py:76] - Logging in user for test
+2026-01-04 10:55:00 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:55:00 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:55:01 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 10:55:01 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 10:55:01 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:55:01 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 10:55:01 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:55:01 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:55:02 - QAAutomation - INFO - [logger.py:76] - Setup: Adding product to cart for checkout test
+2026-01-04 10:55:02 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/mens-wear.php
+2026-01-04 10:55:03 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'cartdesk')
+2026-01-04 10:55:04 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'checkoutBtn')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - TEST: placement of order
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Typing 'fake_first_name' into element: ('id', 'firstname')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Typing 'fake_last_name' into element: ('id', 'lastname')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Typing 'fake@email.com' into element: ('id', 'email')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Typing '5543124123' into element: ('id', 'phone')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Typing 'fake address 10' into element: ('id', 'address')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Typing 'fake_state' into element: ('id', 'states')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Typing 'fake_city' into element: ('id', 'city')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Typing '3423423' into element: ('id', 'pincode')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'continue')
+2026-01-04 10:55:05 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('css selector', '.col-lg-4 .mb-3 a')
+2026-01-04 10:55:06 - QAAutomation - WARNING - [logger.py:79] - Logout failed in fixture: 'LoginPage' object has no attribute 'logout'
+2026-01-04 10:55:06 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:55:08 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:55:08 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:55:08 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_successful_order
+2026-01-04 10:55:08 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:55:12 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 10:55:12 - QAAutomation - INFO - [logger.py:76] - TEST EXECUTION COMPLETED
+2026-01-04 10:55:12 - QAAutomation - INFO - [logger.py:76] - ================================================================================

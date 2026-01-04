@@ -1,0 +1,142 @@
+2026-01-04 10:11:30 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 10:11:30 - QAAutomation - INFO - [logger.py:76] - TEST EXECUTION STARTED
+2026-01-04 10:11:30 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 10:11:30 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:30 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_successful_login_with_valid_credentials
+2026-01-04 10:11:30 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:30 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:11:31 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:11:31 - QAAutomation - INFO - [logger.py:76] - TEST: Successful login with valid credentials
+2026-01-04 10:11:31 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:11:31 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:11:32 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 10:11:32 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 10:11:32 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:11:32 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 10:11:32 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:11:32 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:11:34 - QAAutomation - INFO - [logger.py:76] - User logged in successfully
+2026-01-04 10:11:34 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:11:36 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:11:36 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:36 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_successful_login_with_valid_credentials
+2026-01-04 10:11:36 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:40 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:40 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_login_failure_with_invalid_password
+2026-01-04 10:11:40 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:40 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:11:41 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:11:41 - QAAutomation - INFO - [logger.py:76] - TEST: Login failure with invalid password
+2026-01-04 10:11:41 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:11:41 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:11:42 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 10:11:42 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 10:11:42 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:11:42 - QAAutomation - INFO - [logger.py:76] - Typing 'wrongpassword' into element: ('id', 'password')
+2026-01-04 10:11:42 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:11:42 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:11:43 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:11:45 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:11:45 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:45 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_login_failure_with_invalid_password
+2026-01-04 10:11:45 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:45 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:45 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_login_failure_with_invalid_email
+2026-01-04 10:11:45 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:45 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:11:46 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:11:46 - QAAutomation - INFO - [logger.py:76] - TEST: Login failure with invalid email
+2026-01-04 10:11:46 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:11:46 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:11:47 - QAAutomation - INFO - [logger.py:76] - Entering username: invalid@demo.com
+2026-01-04 10:11:47 - QAAutomation - INFO - [logger.py:76] - Typing 'invalid@demo.com' into element: ('id', 'email')
+2026-01-04 10:11:47 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:11:47 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 10:11:47 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:11:47 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:11:51 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:11:53 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:11:53 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:53 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_login_failure_with_invalid_email
+2026-01-04 10:11:53 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:53 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:53 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_login_with_empty_credentials[-password123]
+2026-01-04 10:11:53 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:11:53 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:11:54 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:11:54 - QAAutomation - INFO - [logger.py:76] - TEST: Login with empty fields - email: '', password: 'password123'
+2026-01-04 10:11:54 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:11:54 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:11:55 - QAAutomation - INFO - [logger.py:76] - Entering username: 
+2026-01-04 10:11:55 - QAAutomation - INFO - [logger.py:76] - Typing '' into element: ('id', 'email')
+2026-01-04 10:11:55 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:11:55 - QAAutomation - INFO - [logger.py:76] - Typing 'password123' into element: ('id', 'password')
+2026-01-04 10:11:55 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:11:55 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:12:00 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:12:02 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:12:02 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:02 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_login_with_empty_credentials[-password123]
+2026-01-04 10:12:02 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:02 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:02 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_login_with_empty_credentials[test@test.com-]
+2026-01-04 10:12:02 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:02 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:12:03 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:12:03 - QAAutomation - INFO - [logger.py:76] - TEST: Login with empty fields - email: 'test@test.com', password: ''
+2026-01-04 10:12:03 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:12:03 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:12:04 - QAAutomation - INFO - [logger.py:76] - Entering username: test@test.com
+2026-01-04 10:12:04 - QAAutomation - INFO - [logger.py:76] - Typing 'test@test.com' into element: ('id', 'email')
+2026-01-04 10:12:04 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:12:04 - QAAutomation - INFO - [logger.py:76] - Typing '' into element: ('id', 'password')
+2026-01-04 10:12:04 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:12:04 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:12:04 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:12:06 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:12:06 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:06 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_login_with_empty_credentials[test@test.com-]
+2026-01-04 10:12:06 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:06 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:06 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_login_with_empty_credentials[-]
+2026-01-04 10:12:06 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:06 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:12:07 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:12:07 - QAAutomation - INFO - [logger.py:76] - TEST: Login with empty fields - email: '', password: ''
+2026-01-04 10:12:07 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:12:07 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:12:08 - QAAutomation - INFO - [logger.py:76] - Entering username: 
+2026-01-04 10:12:08 - QAAutomation - INFO - [logger.py:76] - Typing '' into element: ('id', 'email')
+2026-01-04 10:12:08 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:12:08 - QAAutomation - INFO - [logger.py:76] - Typing '' into element: ('id', 'password')
+2026-01-04 10:12:08 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:12:08 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:12:08 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:12:11 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:12:11 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:11 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_login_with_empty_credentials[-]
+2026-01-04 10:12:11 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:11 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:11 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_logout_functionality
+2026-01-04 10:12:11 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:11 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:12:12 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:12:12 - QAAutomation - INFO - [logger.py:76] - TEST: Logout functionality
+2026-01-04 10:12:12 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:12:12 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:12:13 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 10:12:13 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 10:12:13 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:12:13 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 10:12:13 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:12:13 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:12:14 - QAAutomation - INFO - [logger.py:76] - Logging out
+2026-01-04 10:12:14 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('css selector', 'button#logoutBtn')
+2026-01-04 10:12:14 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:12:16 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:12:16 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:16 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_logout_functionality
+2026-01-04 10:12:16 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:12:16 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 10:12:16 - QAAutomation - INFO - [logger.py:76] - TEST EXECUTION COMPLETED
+2026-01-04 10:12:16 - QAAutomation - INFO - [logger.py:76] - ================================================================================

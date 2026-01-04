@@ -1,0 +1,14 @@
+# Core Selenium
+selenium==4.15.2
+
+# WebDriver Manager - Auto-manages browser drivers
+webdriver-manager==4.0.1
+
+# Testing Framework
+pytest==7.4.3
+pytest-html==4.1.1
+pytest-xdist==3.5.0
+
+# Configuration
+PyYAML==6.0.1
+

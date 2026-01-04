@@ -1,0 +1,40 @@
+# Browser Configuration
+browser:
+  # type: "chrome"  # Options: chrome, firefox, edge - Not implemented
+  headless: False  # Set to true for headless mode
+
+# Wait Configuration
+waits:
+  implicit_wait: 10  # seconds
+  explicit_wait: 15  # seconds
+  page_load_timeout: 30  # seconds
+
+# Application Under Test
+application:
+  base_url: "https://shop.qaautomationlabs.com/"
+
+# Test User Credentials
+credentials:
+  valid_user:
+    email: "demo@demo.com"
+    password: "demo"
+  invalid_user:
+    email: "invalid@demo.com"
+    password: "wrongpassword"
+
+# Logging Configuration
+logging:
+  level: "INFO"  # Options: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  log_to_console: true
+  log_to_file: true
+  log_file_path: "logs/test_execution.log"
+
+# Screenshots
+screenshots:
+  on_failure: true
+  save_path: "reports/screenshots/"
+
+# Reporting
+reporting:
+  html_report: true
+  report_path: "reports/report.html"

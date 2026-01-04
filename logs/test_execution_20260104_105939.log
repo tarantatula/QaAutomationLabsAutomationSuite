@@ -1,0 +1,153 @@
+2026-01-04 10:59:39 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 10:59:39 - QAAutomation - INFO - [logger.py:76] - TEST EXECUTION STARTED
+2026-01-04 10:59:39 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 10:59:39 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:59:39 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_add_single_product_to_cart
+2026-01-04 10:59:39 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:59:39 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:59:40 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:59:40 - QAAutomation - INFO - [logger.py:76] - Logging in user for test
+2026-01-04 10:59:40 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:59:40 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:59:41 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 10:59:41 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 10:59:41 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:59:41 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 10:59:41 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:59:41 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:59:42 - QAAutomation - INFO - [logger.py:76] - TEST: Add single product to Cart
+2026-01-04 10:59:42 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/mens-wear.php
+2026-01-04 10:59:43 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'cartdesk')
+2026-01-04 10:59:44 - QAAutomation - WARNING - [logger.py:79] - Logout failed in fixture: 'LoginPage' object has no attribute 'logout'
+2026-01-04 10:59:44 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 10:59:46 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 10:59:46 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:59:46 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_add_single_product_to_cart
+2026-01-04 10:59:46 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:59:50 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:59:50 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_add_multiple_products_to_cart
+2026-01-04 10:59:50 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 10:59:50 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 10:59:52 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 10:59:52 - QAAutomation - INFO - [logger.py:76] - Logging in user for test
+2026-01-04 10:59:52 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 10:59:52 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 10:59:53 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 10:59:53 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 10:59:53 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 10:59:53 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 10:59:53 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 10:59:53 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 10:59:54 - QAAutomation - INFO - [logger.py:76] - TEST: Add multiple product to Cart
+2026-01-04 10:59:54 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/mens-wear.php
+2026-01-04 10:59:54 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/womens-wear.php
+2026-01-04 10:59:55 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/kids-wear.php
+2026-01-04 10:59:56 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/electronics.php
+2026-01-04 10:59:56 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'cartdesk')
+2026-01-04 10:59:58 - QAAutomation - WARNING - [logger.py:79] - Logout failed in fixture: 'LoginPage' object has no attribute 'logout'
+2026-01-04 10:59:58 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 11:00:00 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 11:00:00 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:00 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_add_multiple_products_to_cart
+2026-01-04 11:00:00 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:04 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:04 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_cart_calculations_accuracy
+2026-01-04 11:00:04 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:04 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 11:00:05 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 11:00:05 - QAAutomation - INFO - [logger.py:76] - Logging in user for test
+2026-01-04 11:00:05 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 11:00:05 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 11:00:06 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 11:00:06 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 11:00:06 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 11:00:06 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 11:00:06 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 11:00:06 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 11:00:07 - QAAutomation - INFO - [logger.py:76] - TEST: Cart calculations accuracy
+2026-01-04 11:00:07 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/electronics.php
+2026-01-04 11:00:08 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'cartdesk')
+2026-01-04 11:00:09 - QAAutomation - WARNING - [logger.py:79] - Logout failed in fixture: 'LoginPage' object has no attribute 'logout'
+2026-01-04 11:00:09 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 11:00:11 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 11:00:11 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:11 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_cart_calculations_accuracy
+2026-01-04 11:00:11 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:15 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:15 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_update_cart_quantity
+2026-01-04 11:00:15 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:15 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 11:00:17 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 11:00:17 - QAAutomation - INFO - [logger.py:76] - Logging in user for test
+2026-01-04 11:00:17 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 11:00:17 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 11:00:18 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 11:00:18 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 11:00:18 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 11:00:18 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 11:00:18 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 11:00:18 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 11:00:19 - QAAutomation - INFO - [logger.py:76] - TEST: Update cart quantity
+2026-01-04 11:00:19 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/mens-wear.php
+2026-01-04 11:00:19 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/mens-wear.php
+2026-01-04 11:00:20 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'cartdesk')
+2026-01-04 11:00:21 - QAAutomation - INFO - [logger.py:76] - Typing '5' into element: ('class name', 'qty')
+2026-01-04 11:00:21 - QAAutomation - WARNING - [logger.py:79] - Logout failed in fixture: 'LoginPage' object has no attribute 'logout'
+2026-01-04 11:00:21 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 11:00:24 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 11:00:24 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:24 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_update_cart_quantity
+2026-01-04 11:00:24 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:28 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:28 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_remove_item_from_cart
+2026-01-04 11:00:28 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:28 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 11:00:29 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 11:00:29 - QAAutomation - INFO - [logger.py:76] - Logging in user for test
+2026-01-04 11:00:29 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 11:00:29 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 11:00:30 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 11:00:30 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 11:00:30 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 11:00:30 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 11:00:30 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 11:00:30 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 11:00:31 - QAAutomation - INFO - [logger.py:76] - TEST: Remove item from cart
+2026-01-04 11:00:31 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/womens-wear.php
+2026-01-04 11:00:32 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'cartdesk')
+2026-01-04 11:00:43 - QAAutomation - ERROR - [logger.py:82] - Element not found within 1 seconds: ('css selector', 'tbody tr h3')
+2026-01-04 11:00:43 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('class name', 'fa-trash')
+2026-01-04 11:00:43 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('class name', 'fa-trash')
+2026-01-04 11:00:43 - QAAutomation - WARNING - [logger.py:79] - Logout failed in fixture: 'LoginPage' object has no attribute 'logout'
+2026-01-04 11:00:43 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 11:00:46 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 11:00:46 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:46 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_remove_item_from_cart
+2026-01-04 11:00:46 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:50 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:50 - QAAutomation - INFO - [logger.py:76] - STARTING TEST: test_proceed_to_checkout_and_complete_purchase
+2026-01-04 11:00:50 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:50 - QAAutomation - INFO - [logger.py:76] - Setting up WebDriver
+2026-01-04 11:00:51 - QAAutomation - INFO - [logger.py:76] - Window maximized
+2026-01-04 11:00:51 - QAAutomation - INFO - [logger.py:76] - Logging in user for test
+2026-01-04 11:00:51 - QAAutomation - INFO - [logger.py:76] - Navigating to login page
+2026-01-04 11:00:51 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/
+2026-01-04 11:00:52 - QAAutomation - INFO - [logger.py:76] - Entering username: demo@demo.com
+2026-01-04 11:00:52 - QAAutomation - INFO - [logger.py:76] - Typing 'demo@demo.com' into element: ('id', 'email')
+2026-01-04 11:00:52 - QAAutomation - INFO - [logger.py:76] - Entering password
+2026-01-04 11:00:52 - QAAutomation - INFO - [logger.py:76] - Typing 'demo' into element: ('id', 'password')
+2026-01-04 11:00:52 - QAAutomation - INFO - [logger.py:76] - Clicking login button
+2026-01-04 11:00:52 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'loginBtn')
+2026-01-04 11:00:53 - QAAutomation - INFO - [logger.py:76] - TEST: Proceed to checkout from cart
+2026-01-04 11:00:53 - QAAutomation - INFO - [logger.py:76] - Navigating to: https://shop.qaautomationlabs.com/mens-wear.php
+2026-01-04 11:00:54 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'cartdesk')
+2026-01-04 11:00:55 - QAAutomation - INFO - [logger.py:76] - Clicking element: ('id', 'checkoutBtn')
+2026-01-04 11:00:55 - QAAutomation - WARNING - [logger.py:79] - Logout failed in fixture: 'LoginPage' object has no attribute 'logout'
+2026-01-04 11:00:55 - QAAutomation - INFO - [logger.py:76] - Tearing down WebDriver
+2026-01-04 11:00:58 - QAAutomation - INFO - [logger.py:76] - Browser closed
+2026-01-04 11:00:58 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:00:58 - QAAutomation - INFO - [logger.py:76] - COMPLETED TEST: test_proceed_to_checkout_and_complete_purchase
+2026-01-04 11:00:58 - QAAutomation - INFO - [logger.py:76] - ============================================================
+2026-01-04 11:01:02 - QAAutomation - INFO - [logger.py:76] - ================================================================================
+2026-01-04 11:01:02 - QAAutomation - INFO - [logger.py:76] - TEST EXECUTION COMPLETED
+2026-01-04 11:01:02 - QAAutomation - INFO - [logger.py:76] - ================================================================================
